@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dior Cuir Saddle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#24130a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#1f1109;
+  --cocoa:#2e1a0e;
+  --cognac:#7a4220;
+  --saddle:#a8642f;
+  --tan:#d1a276;
+  --cream:#f4ebdd;
+  --sand:#cdbba3;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--espresso);
+  color:var(--sand);
+  font-family:var(--sans);
+  font-weight:300;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;
+  padding:48px 24px 72px;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 38%, #8a5329 0%, rgba(122,66,32,.5) 38%, transparent 72%),
+    linear-gradient(180deg,var(--cocoa) 0%,var(--espresso) 100%);
+  position:relative;overflow:hidden;
+}
+/* saddle stitching around the hero */
+.hero::before{
+  content:"";position:absolute;inset:14px;
+  border:1.5px dashed rgba(209,162,118,.45);border-radius:10px;pointer-events:none;
+}
+.stage{position:relative;width:min(62vw,280px);aspect-ratio:3/4;display:grid;place-items:center;margin-bottom:40px}
+.stage::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,236,210,.3) 50%,transparent 65%);
+  transform:translateX(-120%);
+  animation:sweep 2.4s .6s ease-out forwards;
+  pointer-events:none;mix-blend-mode:screen;
+}
+@keyframes sweep{to{transform:translateX(120%)}}
+.stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.placeholder{width:100%;height:100%}
+.pick{
+  position:absolute;bottom:-34px;left:50%;transform:translateX(-50%);
+  font:400 .75rem var(--sans);letter-spacing:.04em;color:var(--tan);
+  background:none;border:1px solid rgba(209,162,118,.5);border-radius:999px;
+  padding:6px 16px;cursor:pointer;white-space:nowrap;
+}
+.pick:hover{color:var(--cream);border-color:var(--cream)}
+.hidden{display:none!important}
+
+.house{font-size:.85rem;letter-spacing:.32em;text-transform:uppercase;color:var(--tan);margin-bottom:10px}
+h1{
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(2.8rem,11vw,5.4rem);line-height:1.05;color:var(--cream);
+}
+.sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,3.4vw,1.4rem);color:var(--tan);margin-top:10px}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:1px;height:30px;background:linear-gradient(var(--tan),transparent)}
+
+/* SECTIONS */
+section{padding:88px 24px}
+.wrap{max-width:620px;margin:0 auto}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,6vw,2.5rem);color:var(--cream);line-height:1.2;margin-bottom:28px}
+p+p{margin-top:1.2em}
+.story{background:var(--espresso)}
+.story p{font-size:1.08rem}
+.story em{font-family:var(--serif);color:var(--cream)}
+
+/* COMPOSITION */
+.notes{background:linear-gradient(180deg,var(--espresso),#2a170b 50%,var(--espresso))}
+.pyramid{margin-top:36px;border-radius:4px;overflow:hidden;border:1.5px dashed rgba(209,162,118,.4);padding:6px;background:rgba(0,0,0,.15)}
+.tier{padding:28px 26px}
+.tier:nth-child(1){background:#c58a56;color:#241206}
+.tier:nth-child(2){background:#a8642f;color:#fff3e3}
+.tier:nth-child(3){background:#6b3a1b;color:#f4e3cf}
+.tier h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin-bottom:2px}
+.tier small{display:block;font-size:.8rem;opacity:.8;margin-bottom:10px}
+.tier p{font-size:1.02rem;line-height:1.6;margin:0}
+.caption{font-size:.85rem;color:var(--tan);margin-top:14px}
+
+/* FACTS */
+.facts{background:var(--cocoa)}
+.facts table{width:100%;border-collapse:collapse}
+.facts th,.facts td{text-align:left;padding:14px 0;border-bottom:1px solid rgba(209,162,118,.25);font-weight:300;vertical-align:top}
+.facts th{font-family:var(--serif);font-weight:400;color:var(--cream);width:42%;padding-right:16px}
+
+@media (prefers-reduced-motion:reduce){.stage::after{animation:none;opacity:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="stage">
+    <img id="photo" class="hidden" alt="Dior Cuir Saddle bottle">
+    <svg id="placeholder" class="placeholder" viewBox="0 0 300 400" role="img" aria-label="Dior Cuir Saddle bottle illustration">
+      <defs>
+        <linearGradient id="glass" x1="0" x2="1">
+          <stop offset="0" stop-color="#8a4f26"/><stop offset=".5" stop-color="#d09a62"/><stop offset="1" stop-color="#7a4220"/>
+        </linearGradient>
+      </defs>
+      <rect x="108" y="40" width="84" height="64" rx="4" fill="#1a0e07"/>
+      <rect x="108" y="40" width="84" height="64" rx="4" fill="none" stroke="#5b3a22"/>
+      <rect x="138" y="104" width="24" height="12" fill="#b8905f"/>
+      <rect x="66" y="116" width="168" height="244" rx="8" fill="url(#glass)"/>
+      <rect x="78" y="128" width="12" height="220" rx="6" fill="#fff" opacity=".25"/>
+      <rect x="98" y="212" width="104" height="68" fill="#f4ebdd" opacity=".93"/>
+      <text x="150" y="236" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#1f1109" letter-spacing="4">DIOR</text>
+      <text x="150" y="258" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#7a4220" letter-spacing="3">CUIR SADDLE</text>
+    </svg>
+    <button class="pick" id="pick" type="button">Add bottle photo</button>
+    <input type="file" id="file" accept="image/*" class="hidden">
+  </div>
+  <p class="house">Dior · La Collection Privée</p>
+  <h1>Cuir Saddle</h1>
+  <p class="sub">Eau de Parfum</p>
+  <div class="scroll" aria-hidden="true"></div>
+</header>
+
+<section class="story">
+  <div class="wrap">
+    <h2>The one I wasn’t looking for</h2>
+    <p>It was July 2026, and I was flying home from London on my second trip there. I had already bought a substantial fragrance, so I was more or less convinced that I would not be adding another.</p>
+    <p>Then, at the airport, I walked away with not one but two. One of them was <em>Dior Cuir Saddle</em>, my very first private line fragrance.</p>
+    <p>It is a surprise I am glad I did not talk myself out of. Every time I wear it, I am reminded that the best things in a collection are often the ones you never planned to buy.</p>
+  </div>
+</section>
+
+<section class="notes">
+  <div class="wrap">
+    <h2>What it is made of</h2>
+    <p>Not the wild, smoky leather of tradition. This is a soft, supple leather that sits against the skin like a well-loved bag.</p>
+    <div class="pyramid">
+      <div class="tier"><h3>The leather</h3><small>The signature</small><p>A smooth leather accord, worn like a second skin</p></div>
+      <div class="tier"><h3>The flowers</h3><small>The light</small><p>White flowers that brighten and soften</p></div>
+      <div class="tier"><h3>The woods</h3><small>The warmth</small><p>Light woody notes that hold it all together</p></div>
+    </div>
+    <p class="caption">Inspired by the Dior Saddle bag.</p>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <h2>The details</h2>
+    <table>
+      <tr><th scope="row">House</th><td>Dior</td></tr>
+      <tr><th scope="row">Collection</th><td>La Collection Privée</td></tr>
+      <tr><th scope="row">Concentration</th><td>Unisex Eau de Parfum</td></tr>
+      <tr><th scope="row">Perfumer</th><td>Francis Kurkdjian</td></tr>
+      <tr><th scope="row">Family</th><td>Leathery floral chypre</td></tr>
+      <tr><th scope="row">Added to my collection</th><td>July 2026, on the way back from London</td></tr>
+    </table>
+  </div>
+</section>
+
+<script>
+(function(){
+  // To make the photo permanent: paste your image as a data URL (or a file path
+  // such as "cuir-saddle.jpg" placed beside this file) between the quotes.
+  var PHOTO = "";
+
+  var img = document.getElementById("photo");
+  var ph = document.getElementById("placeholder");
+  var pick = document.getElementById("pick");
+  var file = document.getElementById("file");
+
+  function show(src){
+    img.src = src;
+    img.classList.remove("hidden");
+    ph.classList.add("hidden");
+    pick.classList.add("hidden");
+  }
+
+  if (PHOTO) { show(PHOTO); return; }
+
+  try {
+    var saved = localStorage.getItem("cuir-saddle-photo");
+    if (saved) { show(saved); return; }
+  } catch(e) {}
+
+  pick.addEventListener("click", function(){ file.click(); });
+  file.addEventListener("change", function(){
+    var f = file.files && file.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function(){
+      show(r.result);
+      try { localStorage.setItem("cuir-saddle-photo", r.result); } catch(e) {}
+    };
+    r.readAsDataURL(f);
+  });
+})();
+</script>
+</body>
+</html>
